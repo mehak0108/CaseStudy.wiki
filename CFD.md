@@ -15,4 +15,5 @@ The investigation of fluid flow with thermal changes relies on certain physical 
 
 ![](https://www.simscale.com/docs/_images/3-Lagrangian-Eulerian.jpg)
 
-
+**PDE**
+ To start solving these enormous equations, the next step comes through discretization to ignite the numerical solution process. The numerical solution is a discretization-based method used in order to obtain approximate solutions to complex problems which cannot be solved with analytic methods because of complexity and ambiguities. As seen in Figure 3, solution processes without discretization merely give you an analytic solution which is exact but simple. Moreover, the accuracy of the numerical solution highly depends on the quality of the discretization. Broadly used discretization methods might be specified such as finite difference, finite volume, finite element, spectral (element) methods and boundary element.
