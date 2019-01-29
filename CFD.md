@@ -1,0 +1,18 @@
+In a CFD analysis, the examination of fluid flow in accordance with its physical properties such as velocity, pressure, temperature, density and viscosity is conducted.A mathematical model of the physical case and a numerical method are used in a software tool to analyze the fluid flow. For instance, the Navier-Stokes equations are specified as the mathematical model of the physical case. This describes changes on all those physical properties for both fluid flow and heat transfer. The mathematical model varies in accordance with the content of the problem such as heat transfer, mass transfer, phase change, chemical reaction, etc. Moreover, the reliability of a CFD analysis highly depends on the whole structure of the process. The verification of the mathematical model is extremely important to create an accurate case for solving the problem. Besides, the determination of proper numerical methods to generate a path through the solution is as important as a mathematical model. The software, which the analysis is conducted with is one of the key elements in generating a sustainable product development process, as the amount of physical prototypes can be reduced drastically.**scientists and engineers wanted to generate a method that enabled them to pair a mathematical model and a numerical method with a computer for faster examination.**
+
+**Governing Equations**
+The main structure of thermo-fluids examinations is directed by governing equations that are based on the conservation law of fluid’s physical properties. The basic equations are the three physics laws of conservation:
+
+1. Conservation of Mass: Continuity Equation
+
+2. Conservation of Momentum: Momentum Equation of Newton’s Second Law
+
+3. Conservation of Energy: First Law of Thermodynamics or Energy Equation
+
+These principles state that mass, momentum and energy are stable constants within a closed system. Basically: What comes in, must also go out somewhere else.
+
+The investigation of fluid flow with thermal changes relies on certain physical properties. The three unknowns which must be obtained simultaneously from these three basic conservation equations are the velocity v , pressure p and the absolute temperature T. Yet p and T are considered the two required independent thermodynamics variables. The final form of the conservation equations also contains four other thermodynamics variables; density , the enthalpy  as well as viscosity  and thermal conductivity ; the last two are also transport properties. Since p and T are considered two required independent thermodynamics variables, these four properties are uniquely determined by the value of p and T. Fluid flow should be analyzed to know p and T, v  throughout every point of the flow regime. This is most important before designing any product which involves fluid flow. Furthermore, the method of fluid flow observation based on kinematic properties is a fundamental issue. **Movement of fluid can be investigated with either Lagrangian or Eulerian methods**. **Lagrangian description of fluid motion is based on the theory to follow a fluid particle which is large enough to detect properties**. Initial coordinates at time t0 and coordinates of the same particle at time t1 have to be examined. To follow millions of separate particles through the path is almost impossible.** In the Eulerian method, any specific particle across the path is not followed, instead, the velocity field as a function of time and position is examined**. This missile example precisely fits to emphasize the methods.
+
+![](https://www.simscale.com/docs/_images/3-Lagrangian-Eulerian.jpg)
+
+
